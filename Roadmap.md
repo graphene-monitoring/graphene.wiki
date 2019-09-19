@@ -6,4 +6,8 @@
 
 # More powerful Graphte function migration
 
-# Tag support
+# InfluxDB API Integration - Tag support
+
+# Index Optimization
+
+# Index Lifecycle Management
