@@ -4,7 +4,7 @@
   * [Roadmap](./Roadmap)
   * [Configuration](./Configuration)
     * [Configuration: Graphene Writer](https://github.com/graphene-monitoring/graphene/wiki/Configuration:-Graphene-Writer)
-    * [Default mode (enquire)](./Usage%3A-Default-mode-(enquire))
+    * [Configuration: Graphene Reader](https://github.com/graphene-monitoring/graphene/wiki/Configuration:-Graphene-Reader)
     * [Tutorial mode](./Usage%3A-Tutorial-mode)
   * [Examples](./Examples)
 
