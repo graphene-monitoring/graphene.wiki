@@ -2,7 +2,7 @@
 
   * [Graphene](https://github.com/graphene-monitoring/graphene/wiki/Graphene)
   * [Developer Guide](https://github.com/graphene-monitoring/graphene/wiki/Developer-Guide)
-  * [Roadmap](./Roadmap)
+  * [Quick Start](https://github.com/graphene-monitoring/graphene/wiki/Quick-Guide)
   * [Configuration](./Configuration)
     * [Configuration: Graphene Writer](https://github.com/graphene-monitoring/graphene/wiki/Configuration:-Graphene-Writer)
     * [Configuration: Graphene Reader](https://github.com/graphene-monitoring/graphene/wiki/Configuration:-Graphene-Reader)
