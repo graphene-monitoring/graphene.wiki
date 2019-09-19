@@ -1,1 +1,1 @@
-ddd
+This page provides Graphene configuration description.
