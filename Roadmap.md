@@ -1,4 +1,7 @@
-Add Data Layer: ES
+# New Data Layer - Elasticsearch
 
+# Multi-tenancy support
 
-Multi-tenancy:
+# More powerful Graphte function migration
+
+# Tag support
