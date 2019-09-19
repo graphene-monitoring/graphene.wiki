@@ -3,7 +3,7 @@
   * [Installation](./Installation)
   * [Roadmap](./Roadmap)
   * [Configuration](./Configuration)
-    * [Configuration: Graphene Writer](./Usage%3A-Command-line-modifiers)
+    * [Configuration: Graphene Writer](./https://github.com/graphene-monitoring/graphene/wiki/Configuration:-Graphene-Writer)
     * [Default mode (enquire)](./Usage%3A-Default-mode-(enquire))
     * [Tutorial mode](./Usage%3A-Tutorial-mode)
   * [Examples](./Examples)
