@@ -1,6 +1,10 @@
+You can easily run graphene locally using docker.   
+This makes it easy to see how data is stored in Elasticsearch and Cassandra.  
+
 # Docker
 
-Go to https://github.com/graphene-monitoring/graphene-docker
+Go to https://github.com/graphene-monitoring/graphene-docker   
+and then do it like belows:
 
 ```bash
 $ docker-compose up -d
