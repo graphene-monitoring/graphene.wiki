@@ -1,6 +1,6 @@
 [![npm module](https://rawgit.com/wiki/adriantanasa/github-wiki-sidebar/images/github-wiki-sidebar.svg)](https://www.npmjs.com/package/github-wiki-sidebar)
 
-  * [Installation](./Installation)
+  * [Developer Guide](https://github.com/graphene-monitoring/graphene/wiki/Developer-Guide)
   * [Roadmap](./Roadmap)
   * [Configuration](./Configuration)
     * [Configuration: Graphene Writer](https://github.com/graphene-monitoring/graphene/wiki/Configuration:-Graphene-Writer)
