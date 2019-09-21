@@ -3,6 +3,7 @@
 ![New Data Layer](https://github.com/graphene-monitoring/graphene/blob/master/docs/wiki/Roadmap/Graphene%20Architecture.png)
 
 # Multi-tenancy support
+https://github.com/graphene-monitoring/graphene/blob/master/docs/wiki/multi-tenancy/Multi-Tenancy.png
 
 # More powerful Graphte function migration
 
