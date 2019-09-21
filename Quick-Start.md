@@ -6,15 +6,11 @@ This makes it easy to see how data is stored in Elasticsearch and Cassandra.
 Go to https://github.com/graphene-monitoring/graphene-docker   
 and then do it like belows:
 
+Firstly, run infrastructure docker
+
 ```bash
 $ docker-compose up -d
-$ echo "foo.bar 1 `date +%s`" | nc localhost 2003
-$ open localhost
-// Login grafana using
-// id : admin
-// password : admin123
 ```
-
 
 Second, Create Elasticsearch index for the metric key.
 
@@ -77,6 +73,12 @@ $ CREATE TABLE metric.metric (
   compression={'sstable_compression': 'LZ4Compressor'};
 ```
 
-_Note that it is recommended that you allocate enough memory for the Docker engine._
+Finally, you can test like below:
 
-
+```bash
+$ echo "foo.bar 1 `date +%s`" | nc localhost 2003
+$ open localhost
+// Login grafana using
+// id : admin
+// password : admin123
+```
