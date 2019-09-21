@@ -9,7 +9,7 @@ If you have knowledge about Elasticsearch, you can choose the Elasticsearch whic
 # Multi-Tenancy Support
 ![Multi-Tenancy Support](https://github.com/graphene-monitoring/graphene/blob/master/docs/wiki/multi-tenancy/Multi-Tenancy.png)
 
-# More Powerful Graphte Function Migration
+# More Powerful Graphite Function Migration
 
 # InfluxDB API Integration - Tag Support
 
