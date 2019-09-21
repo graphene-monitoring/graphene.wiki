@@ -6,12 +6,12 @@ If you have knowledge about elasticsearch, you can choose the Elasticsearch whic
 
 ![New Data Layer](https://github.com/graphene-monitoring/graphene/blob/master/docs/wiki/Roadmap/Graphene%20Architecture.png)
 
-# Multi-tenancy support
+# Multi-Tenancy Support
 ![Multi-Tenancy Support](https://github.com/graphene-monitoring/graphene/blob/master/docs/wiki/multi-tenancy/Multi-Tenancy.png)
 
-# More powerful Graphte function migration
+# More Powerful Graphte Function Migration
 
-# InfluxDB API Integration - Tag support
+# InfluxDB API Integration - Tag Support
 
 # Index Optimization
 
