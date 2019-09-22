@@ -16,7 +16,7 @@ metrics can be maintained and managed in isolated clusters.
 
 # How does Graphene work?
 
-# Concepts
+# Concept
 
 ![Concept](https://github.com/graphene-monitoring/graphene/blob/master/docs/wiki/Home/Concepts.png)
 
