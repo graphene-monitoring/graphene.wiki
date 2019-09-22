@@ -16,7 +16,7 @@ metrics can be maintained and managed in isolated clusters.
 
 # How does Graphene work?
 
-# Concept
+# Concepts
 
 ![Concept](https://github.com/graphene-monitoring/graphene/blob/master/docs/wiki/Home/Concepts.png)
 
@@ -25,10 +25,13 @@ Input refers to various patterns for storing metric data.
 For example, you may have input from Graphite or InfluxDB.  
 Each is based on a different data format and converted from Codec to Graphene.
 
-## Graphene Processor
+## Processor
 The Graphene Processor queues the GrapheneMetrics converted from the various inputs and immediately handles to process keys and data.
 
-## Store Layer
+## Storage Layer
 ### Key
+The key refers to a value that can identify the metric.  
+It can also mean a key in Graphite (foo.bar) or a tag and measurement like InfluxDB.
+[key concepts](https://docs.influxdata.com/influxdb/v1.7/concepts/key_concepts/)
 
 ### Data
