@@ -18,6 +18,8 @@ metrics can be maintained and managed in isolated clusters.
 
 # Concepts
 
+![Concept](https://github.com/graphene-monitoring/graphene/blob/master/docs/wiki/Home/Concepts.png)
+
 ## Input
 Input refers to various patterns for storing metric data.  
 For example, you may have input from Graphite or InfluxDB.  
