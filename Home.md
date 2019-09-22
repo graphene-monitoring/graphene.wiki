@@ -30,8 +30,10 @@ The Graphene Processor queues the GrapheneMetrics converted from the various inp
 
 ## Storage Layer
 ### Key
-The key refers to a value that can identify the metric.  
-It can also mean a key in Graphite (foo.bar) or a tag and measurement like InfluxDB.
+The Key refers to a value that can identify the metric.  
+It can also mean a Key in Graphite (foo.bar) or a tag and measurement like InfluxDB.
 [key concepts](https://docs.influxdata.com/influxdb/v1.7/concepts/key_concepts/)
 
 ### Data
+The numeric value of the actual metric.  
+Currently, we only support Handlers stored in Cassandra, and we plan to support Elasticsearch later.
