@@ -15,3 +15,18 @@ also supports multi-tenancy for metrics later, so that large numbers of
 metrics can be maintained and managed in isolated clusters.
 
 # How does Graphene work?
+
+# Concepts
+
+## Input
+Input refers to various patterns for storing metric data.  
+For example, you may have input from Graphite or InfluxDB.  
+Each is based on a different data format and converted from Codec to Graphene.
+
+## Graphene Processor
+The Graphene Processor queues the GrapheneMetrics converted from the various inputs and immediately handles to process keys and data.
+
+## Store Layer
+### Key
+
+### Data
