@@ -88,6 +88,13 @@ _Note that it is recommended that you allocate enough memory for the Docker engi
 
 # 2. Run application at Intellij
 
+Graphene supports the Graphite function.   
+So, you create the Graphite Grammar in Graphene to use below commands:
+
+```console
+$ gradle :graphene-function:generateGrammarSource
+```
+
 Graphene project was composed by Spring framework and Gradle build tools.  
 The main entry point is two parts which are graphene reader and writer.  
 Project settings are easy using by [Intellij](https://www.jetbrains.com/idea/).   
