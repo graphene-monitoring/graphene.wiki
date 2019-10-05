@@ -28,7 +28,7 @@ Each is based on a different data format and converted from Codec to Graphene.
 ## Processor
 The Graphene Processor queues the GrapheneMetrics converted from the various inputs and immediately handles to process keys and data.
 
-## Storage Layer
+## Store Layer
 ### Key
 The Key refers to a value that can identify the metric.  
 It can also mean a Key in Graphite (foo.bar) or a tag and measurement like InfluxDB.
