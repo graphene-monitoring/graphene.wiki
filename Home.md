@@ -21,9 +21,9 @@ metrics can be maintained and managed in isolated clusters.
 ![Concept](https://github.com/graphene-monitoring/graphene/blob/master/docs/wiki/Home/Concepts.png)
 
 ## Input
-Input refers to various patterns for storing metric data.  
-For example, you may have input from Graphite or InfluxDB.  
-Each is based on a different data format and converted from Codec to Graphene.
+Input refers to the various metric system interface for receiving metric data.  
+For example, you may have multiple inputs like Graphite and InfluxDB.  
+Each is based on a different data format and converted by MetricConverter from Graphite or InfluxDB to Graphene.
 
 ## Processor
 The Graphene Processor queues the GrapheneMetrics converted from the various inputs and immediately handles to process keys and data.
