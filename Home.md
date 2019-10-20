@@ -38,7 +38,7 @@ It can also mean a Key in Graphite (foo.bar) or a tag and measurement like Influ
 
 ![Key Store Architecture](https://github.com/graphene-monitoring/graphene/blob/master/docs/wiki/Home/Key-Store-Architecture.png)
 
-각각의 KeyStoreHandler 는 특정한 Tenant 에 대한 Key 저장을 책임지게 되며, `IndexName:Tenant:[Date|CURRENT]` 를 alias 로 사용하게 됩니다. 현재 Write 가 되고 있는 Alias 는 IndexName:Tenant:CURRENT 로 특별하기 Date 가 아닌 값을 가지게 됩니다.  KeyStoreHandler 는 단순하게 `IndexName:Tenant:CURRENT` Alias 가 할당된 Index 에만 Metric key 를 저장하게 됩니다.  
+각각의 KeyStoreHandler 는 특정한 Tenant 에 대한 Key 저장을 책임지게 되며, `IndexName:Tenant:[Date|CURRENT]` 를 alias 로 사용하게 됩니다. 현재 Write 가 되고 있는 Alias 는 IndexName:Tenant:CURRENT 로 Date 가 아닌 값을 가지게 됩니다. KeyStoreHandler 는 단순하게 `IndexName:Tenant:CURRENT` Alias 가 할당된 Index 에만 Metric key 를 저장하게 됩니다.  
 
 ES 의 Index 를 특정한 날짜기반으로 Rotating 할 수 있도록 도와주는 역할은 KeyStoreHandler 안에 존재하는 Rotator 가 수행하게 됩니다. 이 Rotator 는 자신이 담당하고 있는 Tenant 의 Alias 를 Rotating 전략에 따라 새로운 Index 를 생성하고 Alias 를 부여합니다. 이를 통해 Index 들은 Tenant 가 각각의 날짜별로 Rotating 됩니다.   
 
