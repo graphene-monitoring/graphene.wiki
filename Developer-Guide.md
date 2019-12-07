@@ -34,13 +34,11 @@ $ docker exec -it cassandra /bin/bash
 $ cqlsh  
 $ CREATE KEYSPACE metric WITH REPLICATION = { 'class' : 'SimpleStrategy', 'replication_factor' : 1 };
 $ CREATE TABLE metric.metric (
-  period int,
-  rollup int,
   tenant text,
   path text,
   time bigint,
-  data list<double>,
-  PRIMARY KEY ((tenant, period, rollup, path), time)
+  data double,
+  PRIMARY KEY ((tenant, path), time)
 ) WITH
   bloom_filter_fp_chance=0.010000 AND
   caching='KEYS_ONLY' AND
