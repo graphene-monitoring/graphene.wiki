@@ -36,7 +36,6 @@ InfluxDB : cpu,servers=server1, usage=10
 {
   "_id": "cpu;servers=server1",	
   "@measurement": "cpu",
-  "@source": "influxDB",
   "cpu": [
     {
       "metric": "usage"
