@@ -1,4 +1,4 @@
-In the following article, you can find out how each Open Source Metric expresses metric which is server1's CPU Usage and how it indexes to graphene key store handler:
+In the following article, you can find out how each open source metric expresses metric which is server1's CPU Usage and how it indexes to graphene key store handler:
 
 Graphite Node : servers.server1.cpu.usage
 ```
