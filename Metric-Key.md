@@ -34,7 +34,7 @@ Prometheus : cpu_usage{servers="server1"} 10
 InfluxDB : cpu,servers=server1, usage=10
 ```
 {
-  "_id": "cpu;cpu;servers=server1",	
+  "_id": "cpu;servers=server1",	
   "@measurement": "cpu",
   "@source": "influxDB",
   "cpu": [
