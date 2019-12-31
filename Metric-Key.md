@@ -1,6 +1,6 @@
 In the following article, you can find out how each open source metric expresses metric which is server1's CPU Usage and how it indexes to graphene key store handler:
 
-Graphite Node : servers.server1.cpu.usage
+Graphite 9.x or 1.x : servers.server1.cpu.usage
 ```
 {
   "_id" : "NONE_servers.server1.cpu.usage",
@@ -13,7 +13,7 @@ Graphite Node : servers.server1.cpu.usage
 }
 ```
 
-Graphite Tag : cpu.usage;servers=server1
+Graphite 1.1.x Tag : cpu.usage;servers=server1
 ```
 {
   "_id": "cpu.usage;servers=server1",
@@ -31,23 +31,6 @@ Prometheus : cpu_usage{servers="server1"} 10
 }
 ```
 
-If you want to use graphite tag metric with influxDB, add the measurement tag key.
-
-Graphite Tag : usage;servers=server1;measurement=cpu
-```
-{
-  "_id": "NONE;cpu;servers=server1",
-  "@source" : "graphite",
-  "@measurement": "cpu",
-  "server" : "server1",
-  "cpu": [{
-	"metric" : "usage"
-  }]
-}
-```
-
-==========================================================================
-
 InfluxDB : cpu,servers=server1, usage=10
 ```
 {
@@ -63,5 +46,21 @@ InfluxDB : cpu,servers=server1, usage=10
     }
   ],
   "servers": "server1"
+}
+```
+
+How to search both of them which were influxDB, graphite and prometheus metric:
+If you want to use graphite tag metric with influxDB, add the measurement tag key.
+
+Graphite Tag : usage;servers=server1;measurement=cpu
+```
+{
+  "_id": "NONE;cpu;servers=server1",
+  "@source" : "graphite",
+  "@measurement": "cpu",
+  "server" : "server1",
+  "cpu": [{
+	"metric" : "usage"
+  }]
 }
 ```
