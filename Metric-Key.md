@@ -18,7 +18,7 @@ Graphite 1.1.x Tag : cpu.usage;servers=server1
 {
   "_id": "cpu.usage;servers=server1",
   "servers" : "server1",
-  "metric" : "cpu.usage"
+  "name" : "cpu.usage"
 }
 ```
 
