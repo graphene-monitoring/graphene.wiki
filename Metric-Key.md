@@ -1,4 +1,5 @@
 Graphite Node : servers.server1.cpu.usage
+```
 {
   "_id" : "NONE_servers.server1.cpu.usage",
   "0" : "servers",
@@ -8,24 +9,30 @@ Graphite Node : servers.server1.cpu.usage
   "depth" : 4,
   "leaf": true
 }
+```
 
 Graphite Tag : cpu.usage;servers=server1
+```
 {
   "_id": "cpu.usage;servers=server1",
   "servers" : "server1",
   "metric" : "cpu.usage"
 }
+```
 
 Prometheus : cpu_usage{servers="server1"} 10
+```
 {
   "_id": "cpu_usage;servers=server1",
   "servers" : "server1",
   "metric" : "cpu_usage"
 }
+```
 
 If you want to use graphite tag metric with influxDB, add the measurement tag key.
 
 Graphite Tag : usage;servers=server1;measurement=cpu
+```
 {
   "_id": "NONE;cpu;servers=server1",
   "@source" : "graphite",
@@ -35,10 +42,12 @@ Graphite Tag : usage;servers=server1;measurement=cpu
 	"metric" : "usage"
   }]
 }
+```
 
 ==========================================================================
 
 InfluxDB : cpu,servers=server1, usage=10
+```
 {
   "_id": "cpu;cpu;servers=server1",	
   "@measurement": "cpu",
@@ -53,3 +62,4 @@ InfluxDB : cpu,servers=server1, usage=10
   ],
   "servers": "server1"
 }
+```
