@@ -32,18 +32,11 @@ Prometheus : cpu_usage{servers="server1"} 10
 ```
 
 InfluxDB : cpu,servers=server1, usage=10
+=> TagBasedKeyStoreHandler
 ```
 {
-  "_id": "cpu;servers=server1",	
-  "@measurement": "cpu",
-  "cpu": [
-    {
-      "metric": "usage"
-    },
-    {
-      "metric": "idle"
-    }
-  ],
+  "_id": "cpu.usage;servers=server1",	
+  "@name": "cpu.usage",
   "servers": "server1"
 }
 ```
