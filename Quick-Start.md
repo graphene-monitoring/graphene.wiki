@@ -48,8 +48,14 @@ Finally, you can test like below:
 ```bash
 // Graphite old version
 $ echo "foo.bar 1 `date +%s`" | nc localhost 2003
+```
+
+```bash
 // Graphite tag version
 $ echo "foo.bar;host=local 1 `date +%s`" | nc localhost 2003
+```
+
+```bash
 $ open localhost
 // Login grafana using
 // id : admin
