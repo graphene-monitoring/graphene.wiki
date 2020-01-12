@@ -12,37 +12,7 @@ Firstly, run infrastructure docker
 $ docker-compose up -d
 ```
 
-Second, Create Elasticsearch index for the metric key.
-
-```json
-$ curl -XPUT 'http://localhost:9200/metric' -d '{
-  "mappings": {
-    "path": {
-      "properties": {
-        "path": {
-          "index": "not_analyzed",
-          "type": "string"
-        },
-        "depth": {
-          "type": "long"
-        },
-        "leaf": {
-          "type": "boolean"
-        },
-        "tenant": {
-          "type": "string"
-        }
-      }
-    }
-  },
-  "settings": {
-    "number_of_replicas": 0,
-    "number_of_shards": 5
-  }
-}'
-```
-
-Third, Create Cassandra keyspace and table for metric data.
+Second, Create Cassandra keyspace and table for metric data.
 
 ```console
 $ docker exec -it cassandra /bin/bash
