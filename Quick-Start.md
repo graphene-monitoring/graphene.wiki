@@ -46,7 +46,10 @@ $ CREATE TABLE metric.metric (
 Finally, you can test like below:
 
 ```bash
+// Graphite old version
 $ echo "foo.bar 1 `date +%s`" | nc localhost 2003
+// Graphite tag version
+$ echo "foo.bar;host=local 1 `date +%s`" | nc localhost 2003
 $ open localhost
 // Login grafana using
 // id : admin
