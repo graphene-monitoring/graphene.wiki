@@ -1,3 +1,4 @@
+Related issue: [#44](https://github.com/graphene-monitoring/graphene/issues/44)
 ## Current metric store strategy in Cassandra
 Metrics are stored in Cassandra to a table created with following DDL:
 ```
