@@ -75,4 +75,4 @@ The expected benefits are:
 
 The expected troubles are:
 - Have a chance to lose partial data.
-- Have to make at least the same number of requests or more to the current when system tries to read data in certain time range because data will be distributed over time buckets.
+- Have to make at least the same number of requests or more to the current when system tries to read data in certain time range because data is distributed over time buckets.
