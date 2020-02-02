@@ -3,6 +3,8 @@
   * [Home](https://github.com/graphene-monitoring/graphene/wiki/Home)
   * [Concept](https://github.com/graphene-monitoring/graphene/wiki/Concept)
     * [Metric Key](https://github.com/graphene-monitoring/graphene/wiki/Metric-Key)
+    * [Metric Data Store](https://github.com/graphene-monitoring/graphene/wiki/Concept-of-offset-based-metric-store-strategy-in-Cassandra)
+    * [Metric Data Read](https://github.com/graphene-monitoring/graphene/wiki/How-to-read-metrics-stored-using-offset-based-strategy-from-Cassandra)
   * [Quick Start](https://github.com/graphene-monitoring/graphene/wiki/Quick-Start)
   * [Developer Guide](https://github.com/graphene-monitoring/graphene/wiki/Developer-Guide)
   * [Roadmap](https://github.com/graphene-monitoring/graphene/wiki/Roadmap)
